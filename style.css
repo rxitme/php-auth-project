@@ -1,0 +1,76 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f2f5;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-wrap, .profile-wrap, .home-wrap {
+    background: #fff;
+    border-radius: 10px;
+    padding: 36px 40px;
+    width: 100%;
+    max-width: 440px;
+    box-shadow: 0 2px 16px rgba(0,0,0,.10);
+}
+
+h1 { font-size: 1.5rem; margin-bottom: 24px; }
+
+.field { margin-bottom: 16px; }
+.field label { display: block; font-size: .85rem; margin-bottom: 5px; color: #555; }
+.field input {
+    width: 100%; padding: 10px 12px;
+    border: 1px solid #ccc; border-radius: 6px;
+    font-size: .95rem; transition: border-color .2s;
+}
+.field input:focus { outline: none; border-color: #5b7de8; }
+.field.has-error input { border-color: #e74c3c; }
+.error { font-size: .8rem; color: #e74c3c; margin-top: 4px; display: block; }
+
+button[type="submit"] {
+    width: 100%; padding: 11px;
+    background: #5b7de8; color: #fff;
+    border: none; border-radius: 6px;
+    font-size: 1rem; cursor: pointer;
+    margin-top: 8px; transition: background .2s;
+}
+button[type="submit"]:hover { background: #3a5bc7; }
+
+.auth-link { text-align: center; margin-top: 14px; font-size: .88rem; color: #666; }
+.auth-link a { color: #5b7de8; text-decoration: none; }
+
+.alert { padding: 10px 14px; border-radius: 6px; margin-bottom: 16px; font-size: .9rem; }
+.alert-success { background: #eafaf1; color: #1e8449; border: 1px solid #a9dfbf; }
+
+.profile-header {
+    display: flex; justify-content: space-between;
+    align-items: center; margin-bottom: 22px;
+}
+.btn-logout {
+    font-size: .85rem; color: #e74c3c;
+    text-decoration: none; border: 1px solid #e74c3c;
+    padding: 5px 12px; border-radius: 5px;
+}
+.btn-logout:hover { background: #e74c3c; color: #fff; }
+
+fieldset.password-section {
+    border: 1px solid #e5e7eb; border-radius: 6px;
+    padding: 14px 16px; margin: 16px 0;
+}
+fieldset.password-section legend { font-size: .85rem; padding: 0 6px; color: #888; }
+fieldset.password-section legend span { font-weight: normal; font-style: italic; }
+
+.home-wrap { text-align: center; }
+.home-wrap p { margin: 18px 0; }
+.btn, .btn-outline {
+    display: inline-block; padding: 10px 22px;
+    border-radius: 6px; text-decoration: none;
+    font-size: .95rem; margin: 4px;
+}
+.btn { background: #5b7de8; color: #fff; }
+.btn-outline { border: 1px solid #5b7de8; color: #5b7de8; }
